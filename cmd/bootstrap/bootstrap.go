@@ -13,6 +13,5 @@ func Run() {
 
 	cfg := config.Load()
 	routes.RegisterRoutes(r)
-
 	r.Run(":" + cfg.SvcPort) // localhost:8080
 }

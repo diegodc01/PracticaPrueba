@@ -9,6 +9,6 @@ func RegisterRoutes(router *gin.Engine) {
 	api := router.Group("/api")
 	{
 		api.GET("/health", handler.Health)
-		api.POST("/prote", handler.Saludo)
+		api.POST("/saludo", handler.Saludo)
 	}
 }
